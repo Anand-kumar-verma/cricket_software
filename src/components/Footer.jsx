@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { IMAGES } from '../data/images'
 import { BRAND } from '../data/mock'
 
@@ -5,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-bar">
-        <div className="footer-links"><a>Terms and Conditions</a><a>Responsible Gaming</a></div>
+        <div className="footer-links"><Link to="/terms">Terms and Conditions</Link><Link to="/responsible-gaming">Responsible Gaming</Link></div>
         <div className="support">24X7 Support</div>
         <div />
       </div>

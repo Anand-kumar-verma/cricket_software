@@ -11,6 +11,7 @@ import CurrentBet from './pages/CurrentBet'
 import CasinoResults from './pages/CasinoResults'
 import ButtonValues from './pages/ButtonValues'
 import Login from './pages/Login'
+import DocPage from './pages/DocPage'
 
 function Layout() {
   const { user } = useAuth()
@@ -32,6 +33,8 @@ export default function App() {
     <AuthProvider>
       <Routes>
         <Route path="/login" element={<Login />} />
+        <Route path="/terms" element={<DocPage doc="terms" />} />
+        <Route path="/responsible-gaming" element={<DocPage doc="responsible" />} />
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/sport/:sport" element={<Home />} />
